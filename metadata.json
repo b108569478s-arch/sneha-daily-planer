@@ -1,0 +1,6 @@
+{
+  "name": "Sneha’s Daily Planner",
+  "description": "A personal daily planner for managing schedules, tasks, custom folders, people, payments, and voice commands locally in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
